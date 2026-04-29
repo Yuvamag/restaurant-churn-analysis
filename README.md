@@ -29,7 +29,7 @@ Customer churn — when a customer stops ordering — is one of the biggest chal
 ## 🗂️ Project Structure
 
 ```
-├── churn.ipynb                  # Main Jupyter notebook
+├── customer_churn_analysis.ipynb                  # Main Jupyter notebook
 ├── synthetic_restaurant_data.csv  # Dataset
 └── README.md
 ```
